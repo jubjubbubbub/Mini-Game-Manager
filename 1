@@ -1,0 +1,14 @@
+public class MiniGameManager : MonoBehaviour {
+    public enum MiniGameType { PacketPop, GhostScan, SaltToss }
+    public MiniGameType activeGame;
+
+    public void StartMiniGame(MiniGameType gameType) {
+        activeGame = gameType;
+        // Load mini-game scene or activate UI
+    }
+
+    public void EndMiniGame(int score) {
+        Debug.Log($"Mini-game {activeGame} ended with score: {score}");
+        // Trigger rewards based on score
+    }
+}
